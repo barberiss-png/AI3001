@@ -1,0 +1,43 @@
+{
+  "drugs": [
+    {
+      "id": 1,
+      "name": "ACE Inhibitor",
+      "generic": "Lisinopril",
+      "brands": ["Prinivil", "Zestril"],
+      "category": "Cardiovascular",
+      "year": "P2",
+      "semester": "Fall",
+      "genre": "Pop",
+      "dosage": "20-40mg daily",
+      "indications": ["Hypertension", "Heart Failure", "MI", "Diabetic Nephropathy"],
+      "contraindications": ["Pregnancy", "Angioedema", "Bilateral Renal Artery Stenosis"],
+      "side_effects": ["Dry Cough", "Hyperkalemia", "First Dose Hypotension"],
+      "lyrics": {
+        "verse1": "When your pressure's running high, feeling dizzy in your head\nThere's an ACE up your sleeve, Lisinopril instead\nBlocks angiotensin two, vasodilation's true\nTwenty to forty mg, once daily will do",
+        "chorus": "Li-sin-o-pril, keeping pressure down\nFirst dose hypotension, don't fall to the ground\nWatch that potassium rise, and that dry cough surprise\nContraindicated when pregnant, that's no lie!\nPrinivil and Zestril are the brands you'll find\nKeep these names in mind!",
+        "verse2": "Heart failure, MI, diabetic nephropathy\nThis ACE inhibitor works so effectively\nBut watch for angioedema, it's rare but can occur\nAnd with NSAIDs be careful, kidney function might blur"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Beta Blocker",
+      "generic": "Metoprolol",
+      "brands": ["Lopressor", "Toprol XL"],
+      "category": "Cardiovascular",
+      "year": "P2",
+      "semester": "Fall",
+      "genre": "Rock",
+      "dosage": "25-50mg BID",
+      "indications": ["Hypertension", "Angina", "Heart Failure", "MI"],
+      "contraindications": ["Asthma", "Severe Bradycardia", "Heart Block"],
+      "side_effects": ["Bradycardia", "Fatigue", "Depression", "Impotence"],
+      "lyrics": {
+        "verse1": "When your heart's racing fast, Metoprolol's the key\nBeta one selective, works so effectively\nTwenty five to fifty mg, twice daily you'll see\nBlocks those beta receptors, keeps your heart free",
+        "chorus": "Met-o-pro-lol, slowing down your heart\nLopressor and Toprol XL, that's where you start\nWatch for bradycardia, and that fatigue you'll feel\nDon't stop abruptly, withdrawal's real!",
+        "verse2": "Hypertension, angina, heart failure too\nThis beta blocker works for me and you\nBut asthma patients beware, it might constrict your air\nAnd with diabetes watch out, it might hide your low blood sugar"
+      }
+    }
+  ]
+}
+
