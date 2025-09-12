@@ -1,0 +1,133 @@
+{
+  "drugs": [
+    {
+      "id": 1,
+      "name": "P1 Semester 1 - Cardiovascular Drugs",
+      "generic": "Comprehensive Study",
+      "brands": ["Multiple Classes"],
+      "category": "Cardiovascular",
+      "year": "P1",
+      "semester": "Fall",
+      "genre": "Pop",
+      "dosage": "Various",
+      "indications": ["Cardiovascular Conditions"],
+      "contraindications": ["Drug-Specific"],
+      "side_effects": ["Class-Specific"],
+      "lyrics": {
+        "verse1": "Sacubitril with valsartan, that's Entresto,\nKeeps the heart strong when the pressures overflow.\nRanolazine is Ranexa, chest pain relief,\nAnd Nitro-Stat nitroglycerin brings comfort and peace.\nImdur with isosorbide, vessels dilate,\nAngina prevention — it's first-rate!",
+        "verse2": "Digoxin is Digitek, Lanoxin's call,\nCardiac glycoside slowing rhythms overall.\nAmiodarone, Pacerone, Nexterone too,\nClass III rhythm control — it'll stabilize you.",
+        "verse3": "Dabigatran Pradaxa, a thrombin block,\nWhile Eliquis apixaban keeps Factor Xa locked.\nXarelto rivaroxaban works the same,\nAnd Lovenox enoxaparin is the LMWH game.",
+        "verse4": "Warfarin's Coumadin, a vitamin K fight,\nNeeds INR checks to keep it tight.\nAggrenox combines aspirin with dipyridamole,\nWhile Effient prasugrel plays its role.\nPlavix clopidogrel, Ticagrelor Brilinta too,\nAll P2Y12s — they'll stop clots for you.",
+        "verse5": "Cardura, Cardura XL — doxazosin's ride,\nHytrin terazosin, blood pressure takes a slide.\nCatapres clonidine calms with alpha-2,\nWhile Avapro irbesartan joins the ARB crew.",
+        "verse6": "Diovan valsartan, Cozaar losartan's name,\nLotensin benazepril, in the ACE game.\nVasotec enalapril, Monopril fosinopril,\nAnd Zestril, Prinivil lisinopril still.",
+        "verse7": "Trandate labetalol, alpha-beta blend,\nCoreg carvedilol, the heart's steady friend.\nTenormin atenolol, Zebeta bisoprolol,\nToprol XL (succinate), Lopressor tartrate for all.\nBystolic nebivolol, selective and neat,\nInderal propranolol, non-selective beat.",
+        "verse8": "Lasix furosemide, water flows free,\nDemadex torsemide, loop's the key.\nDyazide, Maxzide — triamterene plus HCTZ,\nInspra eplerenone, Aldactone's spironolactone, you see.\nHygroton chlorthalidone, thiazide tone,\nMicrozide hydrochlorothiazide, stands alone.",
+        "verse9": "Hydralazine generic, vessel relax,\nWelchol colesevelam binds bile in its tracks.\nZetia ezetimibe blocks cholesterol's door,\nTriCor, Trilipix fenofibrate does more.",
+        "verse10": "Lipitor atorvastatin, Mevacor lovastatin,\nPravachol pravastatin, lower LDL, no debating.\nCrestor rosuvastatin, Zocor simvastatin in line,\nLovaza omega-3s, triglycerides decline.",
+        "verse11": "Norvasc amlodipine, Plendil felodipine,\nProcardia XL nifedipine, blood flows clean.\nCardizem, Cartia, Taztia all for diltiazem,\nCalan, Isoptin, Verelan — verapamil again.",
+        "verse12": "Sudafed pseudoephedrine clears the nose,\nZyrtec cetirizine for sneezes that chose.\nAllegra fexofenadine, Xyzal levocetirizine,\nBenadryl diphenhydramine — antihistamine scene.",
+        "chorus": "Learn by class, it's easier to flow,\nFrom blood thinners to statins, the knowledge will grow.\nBrand and generic, locked in your mind,\nPharmacy mastery — one verse at a time!"
+      }
+    },
+    {
+      "id": 2,
+      "name": "P1 Semester 2 - Endocrine & GI",
+      "generic": "Comprehensive Study",
+      "brands": ["Multiple Classes"],
+      "category": "Endocrine",
+      "year": "P1",
+      "semester": "Spring",
+      "genre": "Pop",
+      "dosage": "Various",
+      "indications": ["Endocrine & GI Conditions"],
+      "contraindications": ["Drug-Specific"],
+      "side_effects": ["Class-Specific"],
+      "lyrics": {
+        "verse1": "Phentermine is Adipex-P, appetite gets controlled,\nA sympathomimetic stimulant, weight loss takes hold.\nMetformin is Glucophage, Glumetza too,\nA biguanide for diabetes, first-line and true.\nLinagliptin is Tradjenta, Sitagliptin is Januvia,\nBoth are DPP-4 inhibitors, that's the trivia.\nDulaglutide's Trulicity, exenatide is Byetta,\nBoth GLP-1 agonists, glucose goals get better.\nLiraglutide's Victoza, Saxenda for weight,\nSemaglutide's Ozempic, Rybelsus, Wegovy—great.\nTirzepatide is Mounjaro, dual action on display,\nGLP-1 and GIP help sugars fade away.\nCanagliflozin Invokana, empagliflozin Jardiance,\nDapagliflozin Farxiga, SGLT2 alliance.\nGlimepiride's Amaryl, glyburide Diabeta,\nGlipizide is Glucotrol, sulfonylurea beta.\nPioglitazone is Actos, a TZD by name,\nImproves insulin sensitivity, part of the game.",
+        "verse2": "Methimazole is Tapazole, thyroid overdrive it stops,\nAn antithyroid agent for hyperthyroid drops.\nNPH insulin Humulin N, Novolin N brand,\nIntermediate acting, steady on hand.\nGlargine is Lantus, Basaglar, Toujeo too,\nLong-acting insulin, twenty-four hours true.\nDegludec is Tresiba, another long stay,\nBasal coverage running all day.\nAspart is NovoLog, lispro Humalog,\nRapid-acting insulins clearing post-meal fog.\nRegular insulin Humulin R, Novolin R short,\nGiven before meals, that's the report.\nLevothyroxine is Synthroid, Levoxyl as well,\nA thyroid hormone replacement patients can tell.\nThyroid extract Armour, natural in design,\nSupports hypothyroidism to keep levels aligned.",
+        "verse3": "Mesalamine Apriso, Lialda, Pentasa,\nAn aminosalicylate for IBD plaza.\nSulfasalazine is Azulfidine, same drug class,\nReducing inflammation in bowel that's crass.\nDicyclomine Bentyl, hyoscyamine Levsin,\nAnticholinergics calm GI within.\nDiphenoxylate with atropine, Lomotil on the chart,\nAn antidiarrheal slowing bowels from the start.\nMetoclopramide is Reglan, dopamine block in place,\nA prokinetic agent quickening gastric pace.\nPromethazine is Phenergan, H1 block in view,\nOndansetron is Zofran, 5HT3 too.\nProchlorperazine is Compazine, antipsychotic and antiemetic both in line.\nLubiprostone Amitiza opens chloride flow,\nLinaclotide Linzess helps bowels go.\nPantoprazole is Protonix, Dexilant is dexlansoprazole,\nBoth are PPIs with acid-control goals.",
+        "verse4": "Acetaminophen Tylenol, pain reliever mild,\nLoperamide Imodium keeps diarrhea styled.\nMeclizine Dramamine, Antivert the name,\nMotion sickness treatment, antihistamine game.\nDextromethorphan Delsym, cough suppressant strong,\nNMDA antagonist quiets cough long.\nFluticasone Flonase, mometasone Nasonex,\nBoth nasal corticosteroids clearing sinus vex.\nFamotidine Pepcid, H2 blocker role,\nPolyethylene glycol Miralax helps bowels stroll.\nIbuprofen Motrin, Advil—NSAID brand,\nNaproxen Naprosyn, Aleve also in hand.\nEsomeprazole Nexium, lansoprazole Prevacid,\nOmeprazole Prilosec—PPI acid lid.",
+        "verse5": "Epinephrine Epipen, Auvi-Q for attack,\nAlpha-beta agonist brings anaphylaxis back.\nTiotropium Spiriva, anticholinergic long,\nIpratropium with albuterol Combivent keeps lungs strong.\nBenzonatate Tessalon Perles, antitussive calm,\nAlbuterol ProAir, Ventolin, SABA the balm.\nLevalbuterol Xopenex, another quick aid,\nRelief for asthma patients rapidly made.\nFluticasone Flovent, beclomethasone QVAR,\nBoth inhaled corticosteroids, standard in care.\nBudesonide with formoterol Symbicort duo,\nFluticasone with salmeterol Advair combo.\nMethylprednisolone Medrol, systemic in class,\nPrednisone Deltasone—oral steroids to pass.\nAzelastine Astepro, H1 blocker spray,\nMontelukast Singulair blocks leukotriene play.",
+        "chorus": "Brand to generic, class in sight,\nStudy these meds, recall them right.\nRepeat the rhythm, let it embed,\nName to the class, it stays in your head."
+      }
+    },
+    {
+      "id": 3,
+      "name": "P2 Semester 1 - Infectious Disease",
+      "generic": "Comprehensive Study",
+      "brands": ["Multiple Classes"],
+      "category": "Infectious Disease",
+      "year": "P2",
+      "semester": "Fall",
+      "genre": "Pop",
+      "dosage": "Various",
+      "indications": ["Infectious Diseases"],
+      "contraindications": ["Drug-Specific"],
+      "side_effects": ["Class-Specific"],
+      "lyrics": {
+        "verse1": "Hydroxychloroquine goes by Plaquenil,\nAn aminoquinoline for malaria and autoimmune chill.\nAlbendazole is Albenza, parasites beware,\nAn anthelmintic medicine clearing worms with care.",
+        "verse2": "Meropenem is Merrem, a carbapenem strong,\nTreats resistant infections when bugs last long.\nCefazolin is Ancef and Cephalexin is Keflex,\nFirst-generation cephalosporins covering gram-positive checks.\nCefuroxime is Ceftin, that's the second in line,\nCefdinir is Omnicef, third generation sign.\nCefepime is Maxipime, fourth generation broad,\nCovers Pseudomonas and gets providers' nod.",
+        "verse3": "Ciprofloxacin is Cipro, good for UTIs,\nLevofloxacin as Levaquin treats lungs and eyes.\nMoxifloxacin is Avelox, another in the zone,\nThese fluoroquinolones block DNA gyrase alone.",
+        "verse4": "Vancomycin is Vancocin, a glycopeptide,\nSerious gram-positive infections, especially MRSA side.\nClindamycin is Cleocin, lincosamide strong,\nAnaerobic coverage to keep infections gone.\nAzithromycin is Zithromax, a macrolide to trust,\nClarithromycin is Biaxin, same class, it's a must.\nFidaxomicin is Dificid, targets C. diff in the gut,\nA macrolide with precision to keep symptoms shut.",
+        "verse5": "Nitrofurantoin is Macrobid, UTIs it clears,\nTrimethoprim with sulfamethoxazole is Bactrim, well known for years.\nChlorhexidine is Peridex, an oral rinse clean,\nLinezolid is Zyvox, oxazolidinone on the scene.\nAmoxicillin is Amoxil, penicillin that's plain,\nAmoxicillin with clavulanate is Augmentin in the game.\nPenicillin V is Pen VK, the original star,\nPiperacillin with tazobactam is Zosyn, IV in the ward.\nRifaximin is Xifaxan, used in GI care,\nDoxycycline is Doryx, a tetracycline affair.\nMinocycline is Minocin and Solodyn too,\nFrom the tetracycline family, treating acne through.",
+        "verse6": "Amphotericin B is Fungizone, strong systemic aid,\nSevere fungal infections, though side effects invade.\nNystatin is Bio-Statin, candida it stops,\nFluconazole is Diflucan, an azole in the shops.\nMicafungin is Mycamine, an echinocandin line,\nKetoconazole is Nizoral, topical works just fine.",
+        "verse7": "Glecaprevir with pibrentasvir is Mavyret in play,\nClearing hepatitis C infections away.\nEntecavir is Baraclude, hepatitis B it fights,\nNitazoxanide is Alinia, protozoa in its sights.\nMetronidazole is Flagyl, anaerobes it kills,\nDolutegravir is Tivicay, for HIV it fills.\nBictegravir with emtricitabine and TDF makes Biktarvy complete,\nWhile Atazanavir is Reyataz, a protease elite.\nEmtricitabine with TDF is Truvada, prevention is key,\nProtecting against HIV with daily therapy.",
+        "verse8": "Acyclovir is Zovirax, herpes it tames,\nValacyclovir is Valtrex, with longer-acting claims.\nOseltamivir is Tamiflu, a flu season friend,\nA neuraminidase inhibitor from beginning to end.",
+        "verse9": "Fluzone and Fluvirin, influenza is stopped,\nPrevnar and Pneumovax keep pneumococcal topped.\nAdacel and Boostrix, Tdap is the way,\nShingrix prevents shingles so nerves do not fray.\nMenquadfi and Menveo, with Trumenba and Bexsero too,\nMeningococcal vaccines keep meningitis through.\nGardasil 9 defends from HPV strains,\nWhile Engerix-B and Heplisav prevent Hep B pains.\nRecombivax and Prehebrio are in that same fight,\nVarivax keeps chickenpox from taking its bite.\nComirnaty and Spikevax, COVID shots today,\nmRNA vaccines keeping illness at bay.",
+        "verse10": "Finasteride is Propecia or Proscar in hand,\nA 5-alpha blocker for prostate gland.\nDonepezil is Aricept, cognition it mends,\nAn acetylcholinesterase inhibitor for dementia trends.\nTamsulosin is Flomax, alpha-1 relief,\nHelps BPH patients and lowers their grief.\nTizanidine is Zanaflex, alpha-2 brings calm,\nRelieves muscle spasms like a soothing balm.\nLidocaine is Lidoderm, pain eased on the skin,\nOxybutynin is Oxytrol, bladder control wins.\nMirabegron is Myrbetriq, a beta-3 aid,\nKlor-Con replenishes potassium displayed.\nFinerenone is Kerendia, blocking aldosterone's might,\nProtecting kidneys in diabetes, keeping numbers right.\nSildenafil is Viagra or Revatio brand,\nTadalafil as Cialis or Adcirca makes a stand.\nCholecalciferol is Delta D3, vitamin D we know,\nSupporting bones and strength wherever we go.",
+        "chorus": "Brand to generic, class on deck,\nPharmacy flow, respect and check.\nSay it out loud, commit it to mind,\nStudy these drugs, recall in time."
+      }
+    },
+    {
+      "id": 4,
+      "name": "P2 Semester 2 - CNS & Pain Management",
+      "generic": "Comprehensive Study",
+      "brands": ["Multiple Classes"],
+      "category": "CNS",
+      "year": "P2",
+      "semester": "Spring",
+      "genre": "Pop",
+      "dosage": "Various",
+      "indications": ["CNS & Pain Conditions"],
+      "contraindications": ["Drug-Specific"],
+      "side_effects": ["Class-Specific"],
+      "lyrics": {
+        "verse1": "Benztropine is Cogentin, helps with tremors, stiff within.\nCarbidopa Levodopa, Sinemet makes dopamine go up.\nRopinirole, Requip too, dopamine agonist working for you.\nSumatriptan, Imitrex pain, migraines fade from serotonin gain.",
+        "verse2": "Carbamazepine, Tegretol, stops the seizures, that's its role.\nDivalproex, Depakote, mood and seizures both it wrote.\nLamotrigine, Lamictal strong, for bipolar and seizures along.\nKeppra's name Levetiracetam, works on seizures, keeps them calm.\nTrileptal is Oxcarbazepine, like Tegretol but gentle, clean.\nTopiramate, Topamax bright, stops seizures and helps migraines right.\nClobazam, Onfi's friend, benzodiazepine seizures to end.\nGabapentin Neurontin for nerve pain, Lyrica Pregabalin works the same.",
+        "verse3": "Dilantin Phenytoin, hydantoin keeps the firing thin.\nVimpat's Lacosamide too, miscellaneous but it will do.\nPropofol is Diprivan, puts you under anesthesia's plan.\nNamenda Memantine for memory, blocks NMDA in Alzheimer's therapy.",
+        "verse4": "Voltaren Diclofenac, NSAID pain relief on track.\nMobic is Meloxicam, once a day for joints and hands.\nCelecoxib, Celebrex COX-2, less stomach ulcers bothering you.\nToradol Ketorolac IV or IM, strongest NSAID, but short-term gem.",
+        "verse5": "Duragesic, Fentanyl patch, strong opioid for pain that's matched.\nMethadone, Methadose it's true, for pain and addiction rescue.\nOxycodone, Roxicodone, OxyContin lasts longer, well-known.\nTramadol Ultram weak opioid, serotonin-norepi also employed.\nVicodin, Lortab are the same, hydrocodone with acetaminophane.\nBuprenorphine, Subutex, partial agonist keeps pain in check.\nSuboxone adds Naloxone in, fights withdrawal and blocks the spin.",
+        "verse6": "Baclofen Lioresal, relaxes spastic muscles well.\nCyclobenzaprine, Flexeril, helps back spasms calm and still.\nMethocarbamol, Robaxin too, relax the muscles working for you.\nIntuniv, guanfacine in disguise, alpha-2 agonist helps focus, be wise.",
+        "verse7": "Buspirone is Buspar calm, non-benzo for anxiety strong.\nSSRIs Celexa, Lexapro, Citalopram and Escitalo.\nProzac Fluoxetine you know, Zoloft Sertraline makes mood grow.\nVilazodone, Viibryd bright, SSRI plus 5-HT1A light.",
+        "verse8": "Trazodone Desyrel helps you sleep, serotonin reuptake it will keep.\nPristiq, Desvenlafaxine, SNRI mood stabilizing.\nCymbalta, Duloxetine too, helps pain and depression renew.\nEffexor, Venlafaxine name, SNRI works the same.\nElavil, Amitriptyline, tricyclic antidepressant seen.\nPamelor, Nortriptyline friend, another TCA to mend.\nRemeron Mirtazapine, alpha-2 blocks, helps appetite in.\nLithobid Lithium steady and small, mood stabilizer prevents manic fall.",
+        "verse9": "Haloperidol, Haldol treat, schizophrenia symptoms beat.\nLatuda Lurasidone too, Abilify Aripiprazole new.\nClozaril Clozapine last line, but agranulocytosis you'll find.\nOlanzapine, Zyprexa best, Quetiapine Seroquel helps with rest.\nRisperdal, Risperidone stays, antipsychotic second gen ways.\nBenzos end with -pam or -lam, Xanax, Ativan, Valium fam.\nKlonopin Clonazepam near, Temazepam Restoril for sleep dear.\nLunesta Eszopiclone, Ambien Zolpidem tucks you home.",
+        "chorus": "Brand to generic, class on deck,\nPharmacy flow, respect and check.\nSay it out loud, commit it to mind,\nStudy these drugs, recall in time."
+      }
+    },
+    {
+      "id": 5,
+      "name": "P3 Semester 1 - Advanced Therapeutics",
+      "generic": "Comprehensive Study",
+      "brands": ["Multiple Classes"],
+      "category": "Advanced",
+      "year": "P3",
+      "semester": "Fall",
+      "genre": "Pop",
+      "dosage": "Various",
+      "indications": ["Advanced Conditions"],
+      "contraindications": ["Drug-Specific"],
+      "side_effects": ["Class-Specific"],
+      "lyrics": {
+        "verse1": "Tacrolimus Prograf, immune suppress,\nCalcineurin block, keeps rejection less.\nMycophenolate, CellCept strong,\nStops T and B cells from going wrong.\nMethotrexate Rheumatrex too,\nCancer, RA, immune subdued.\nAzathioprine Imuran,\nAnother suppressing immune plan.\nAnastrozole Arimidex blocks estrogen,\nFor breast cancer patients it helps them win.\nTamoxifen Nolvadex, Soltamox seen,\nSERM that keeps breast cancer clean.",
+        "verse2": "Bupropion Wellbutrin helps mood and quit,\nDopamine, norepinephrine fit.\nAdderall mixed amphetamine,\nVyvanse lisdexamfetamine.\nRitalin, Concerta methylphenidate,\nStimulants help ADHD regulate.\nProvigil Modafinil keeps you awake,\nNarcolepsy focus for daytime's sake.\nAtomoxetine Strattera's name,\nNorepinephrine reuptake its claim.\nChantix Varenicline partial agonist,\nHelps smokers quit, cravings dismissed.",
+        "verse3": "Differin Adapalene for acne skin,\nClindaMax Clindamycin fights bacteria in.\nBactroban Mupirocin stops infection,\nNystop Nystatin antifungal protection.\nLotrisone mix Clotrimazole and steroid,\nKills fungus and swelling destroyed.\nAndroGel Testosterone gives back strength,\nHormone therapy helps at length.\nPremarin tabs are estrogens too,\nEstrace oral and Vivelle DOT patch renew.\nProgesterone Prometrium joins the team,\nEvista Raloxifene bones stay strong and clean.",
+        "verse4": "Vigamox Moxifloxacin eye,\nAntibiotic fluoroquinolone try.\nAlphagan P Brimonidine clear,\nAlpha-2 lowers pressure here.\nLumigan Bimatoprost, lashes grow too,\nXalatan Latanoprost works for you.\nTravatan Z Travoprost the same,\nProstaglandin drops in glaucoma game.\nTimolol Timoptic beta block,\nLowers pressure, helps eye stock.\nLotemax Loteprednol steroid eye,\nRestasis Cyclosporine tears supply.",
+        "verse5": "Fosamax Alendronate strong,\nActonel Risedronate goes along.\nZometa Reclast Zoledronic acid,\nBisphosphonates keep bones solid.\nColcrys Colchicine stops gout flare,\nZyloprim Allopurinol there.\nUloric Febuxostat XO stop,\nLower uric acid, gout pain drop.",
+        "verse6": "Apri has desogestrel blend,\nYaz with drospirenone to send.\nNuvaRing etonogestrel inside,\nLoestrin norethindrone with pride.\nOrtho Tri-Cyclen Norgestimate,\nCycle control working great.\nDepo-Provera medroxy shot,\nLong-term birth control on the spot.\nO-Pill with norgestrel name,\nAviane, Alesse levonorgestrel same.\nMicronor Errin norethindrone too,\nMany contraceptives just for you.",
+        "verse7": "Humira Adalimumab,\nTNF-alpha it will grab.\nEnbrel Etanercept blocks it as well,\nAutoimmune symptoms quell.",
+        "chorus": "Brand to generic, class on deck,\nPharmacy flow, respect and check.\nSay it out loud, commit it to mind,\nStudy these drugs, recall in time."
+      }
+    }
+  ]
+}
+
