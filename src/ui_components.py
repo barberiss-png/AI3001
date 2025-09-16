@@ -38,7 +38,7 @@ def render_sidebar_filters():
     # Genre filter
     genre = st.sidebar.selectbox(
         "Music Genre",
-        ["All Genres", "Pop", "Rock", "Hip-Hop", "Country", "Electronic", "Classical", "Jazz", "Folk"],
+        ["All Genres", "Pop", "Rock", "R&B", "Hip-Hop", "Country", "Electronic", "Classical", "Jazz", "Folk"],
         index=0
     )
     
